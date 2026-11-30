@@ -16,7 +16,7 @@ Google Gemini reviewed the initial dashboard. Its original response should be re
 | Limitations | Added capacity uncertainty, opponent and day/month group sizes, star and rivalry effects. |
 
 ## Verification and remaining work
-Programmatic checks confirmed 41 unique game dates, no missing attendance values, total 768,573, and exact agreement of all 41 HTML attendance values with the workbook. Histogram counts: 2, 3, 16, 20 in successive 1,000-spectator bins from 16,000 to 20,000. The source website was not independently verified. Browser rendering and group verification remain pending. Group members should open the revised HTML, inspect all six charts, compare key calculations with Excel, and confirm the corrections before publishing. Gemini has not reviewed the revised files yet.
+Programmatic checks confirmed 41 unique game dates, no missing attendance values, total 768,573, and exact agreement of all 41 HTML attendance values with the workbook. Histogram counts: 2, 3, 16, 20 in successive 1,000-spectator bins from 16,000 to 20,000. The source website was not independently verified. The group confirmed completion of browser rendering and group verification, including inspection of all six charts, comparison of key calculations with Excel, and public website accessibility and functionality. Gemini has not reviewed the revised files yet.
 
 Source: supplied MGTS103_Raptors_Complete_Attendance.xlsx; https://www.basketball-reference.com/teams/TOR/2025_games.html
 
